@@ -1,4 +1,4 @@
-# MLBench 2023: Chakra - Advancing ML with Standardized Execution Graphs
+# Chakra - Advancing ML with Standardized Execution Graphs
 
 ## Introduction
 **MLBench 2023** introduces **Chakra**, a novel framework transforming machine learning (ML) performance benchmarking and co-design. Central to Chakra is the concept of **Standardized Execution Graphs** that redefine the representation and evaluation of ML workloads.
