@@ -2,6 +2,8 @@
 
 ## Introduction
 **Chakra**, a novel framework transforming machine learning (ML) performance benchmarking and co-design. Central to Chakra is the concept of **Standardized Execution Graphs** that redefine the representation and evaluation of ML workloads.
+
+
 ![image](https://github.com/mlcommons/chakra/assets/8554137/6c658566-b179-4e8e-b5b6-c26506627706)
 
 ## Standardized Execution Graphs
