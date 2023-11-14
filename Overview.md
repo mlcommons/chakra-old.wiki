@@ -1,7 +1,7 @@
 # Chakra - Advancing ML with Standardized Execution Graphs
 
 ## Introduction
-**MLBench 2023** introduces **Chakra**, a novel framework transforming machine learning (ML) performance benchmarking and co-design. Central to Chakra is the concept of **Standardized Execution Graphs** that redefine the representation and evaluation of ML workloads.
+**Chakra**, a novel framework transforming machine learning (ML) performance benchmarking and co-design. Central to Chakra is the concept of **Standardized Execution Graphs** that redefine the representation and evaluation of ML workloads.
 
 ## Standardized Execution Graphs
 - **Foundation of Chakra:** These graphs are pivotal in Chakra, offering a standardized, adaptable format to represent ML processes.
@@ -18,4 +18,4 @@
 - **Versatility Across Architectures:** Chakra demonstrates adaptability in profiling and optimizing ML workloads across various hardware architectures, showcasing its wide applicability.
 
 ## Conclusion
-_Chakra_, introduced in MLBench 2023, stands out for its innovative use of Standardized Execution Graphs in ML performance benchmarking and co-design. These graphs, integrated with frameworks like PyTorch and FlexFlow, enable a unified, effective approach for analyzing, benchmarking, and optimizing ML systems. This methodology is poised to significantly influence future ML development, promoting enhanced efficiency and collaborative innovation in the field.
+_Chakra_ stands out for its innovative use of Standardized Execution Graphs in ML performance benchmarking and co-design. These graphs, integrated with frameworks like PyTorch and FlexFlow, enable a unified, effective approach for analyzing, benchmarking, and optimizing ML systems. This methodology is poised to significantly influence future ML development, promoting enhanced efficiency and collaborative innovation in the field.
