@@ -12,7 +12,7 @@
 - **Optimization and Benchmarking:** These graphs facilitate accurate benchmarking and optimization, particularly in distributed ML systems.
 
 ## Integration with ML Frameworks
-- **PyTorch and FlexFlow Compatibility:** Chakra seamlessly integrates with popular ML frameworks like PyTorch and FlexFlow, enabling the collection and conversion of execution traces into the Chakra format.
+- **Compatibility:** Chakra seamlessly integrates with popular ML frameworks like PyTorch, TensorFlow, and FlexFlow, enabling the collection and conversion of execution traces into the Chakra format.
 - **Execution Trace Conversion:** Chakra includes tools for converting execution traces from these frameworks into a unified Chakra format, enhancing interoperability and analysis.
 
 ## Chakra's Contributions
