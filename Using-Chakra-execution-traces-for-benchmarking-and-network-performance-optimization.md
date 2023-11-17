@@ -1,4 +1,4 @@
-"Excerpted from the Facebook blog (https://engineering.fb.com/2023/09/07/networking-traffic/chakra-execution-traces-benchmarking-network-performance-optimization/)
+### Excerpted from the Facebook blog (https://engineering.fb.com/2023/09/07/networking-traffic/chakra-execution-traces-benchmarking-network-performance-optimization/) ###
 
 ![image](https://github.com/mlcommons/chakra/assets/8554137/71c6898a-c891-4a79-b82f-efcc24393cc7)
 By [Louis Feng](https://engineering.fb.com/author/louis-feng/), [Shengbao Zheng](https://engineering.fb.com/author/shengbao-zheng/), [Zhaodong Wang](https://engineering.fb.com/author/zhaodong-wang/), [Wenyin Fu](https://engineering.fb.com/author/wenyin-fu/), [James Hongyi Zeng](https://engineering.fb.com/author/james-zeng/)
