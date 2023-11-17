@@ -8,7 +8,7 @@ Meta open sourced a set of tools to enable the collection, analysis, generation,
 
 At Meta, our endeavors are not only geared towards [pushing the boundaries of AI/ML](https://www.metaconnect.com/en/home?utm_source=fbengineering&utm_medium=organic) but also towards optimizing the vast networks that enable these computations. Our agile, reproducible, and standardized benchmarking system plays an important role in this. Through our collaboration with MLCommons, and our deep insights into traditional benchmarking constraints, we have initiated the Chakra execution traces—a graph-based representation of AI/ML workloads. This approach aims to unify diverse execution trace schemas, seeking industry-wide adoption for enhanced AI efficiency analysis tools and holistic performance benchmarking.
 
-The limitations of traditional AI benchmarking methodology
+## The limitations of traditional AI benchmarking methodology ##
 Traditionally, benchmarking AI systems has largely relied on running full ML workloads. Established benchmarking approaches, such as [MLPerf](https://engineering.fb.com/2018/12/12/ml-applications/mask-r-cnn2go/), have provided invaluable insights into the behavior and performance of AI workloads and systems. However, traditional full workload benchmarking presents several challenges:
 
 Difficulty in forecasting future system performance: When designing an AI system, engineers frequently face the challenge of predicting the performance of future systems. Such predictions become even more complex when the compute engines aren’t ready or when changes in network topology and bandwidth become necessary. Relying on full workloads to evaluate the performance of these not-yet-realized systems is not feasible.
