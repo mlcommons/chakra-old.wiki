@@ -21,15 +21,15 @@ Though execution traces are a valuable representation of an ML task, the structu
 
 
 
-How Meta leverages Chakra execution traces
+## How Meta leverages Chakra execution traces ##
 At Meta, we collect execution traces from our production servers every day. These execution traces serve multiple purposes: Benchmarking, visualization, and performance optimization.
 
-Benchmarking
+### Benchmarking ###
 Benchmarking is essential for improving current AI systems and planning future networks. We specifically utilize Chakra execution traces for this task. We have developed several benchmarking tools, including [Mystique](https://dl.acm.org/doi/abs/10.1145/3579371.3589072) and [PARAM](https://github.com/facebookresearch/param). Mystique allows us to replicate the performance of an ML workload by replaying both compute and communication operators found in execution traces. It leverages the Chakra execution trace to record runtime details of a model at the operator level and then replays them to reproduce the original performance. In line with our vision, the [MLCommons Chakra working group](https://mlcommons.org/en/groups/research-chakratracebench/) is curating the ‘Chakra trace benchmark suite’ by gathering execution traces from various industry players.
 
 
 
-Visualization and performance optimization
+### Visualization and performance optimization ###
 One example of visualization and performance optimization is the analysis of collective message sizes. We analyze production execution traces using an automated system. The visual data generated aids us in identifying any balance or imbalance in collective message sizes across different ranks. Our visualization tool can precisely highlight these imbalances, as shown by the below figure. 
 
 
