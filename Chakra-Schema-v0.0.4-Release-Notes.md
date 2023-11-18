@@ -1,6 +1,6 @@
 ## Introduction
 
-The Chakra project is excited to announce the release of Chakra schema v0.0.4, dated October 10th, 2023. This release, available in commit version [c236cfa](https://github.com/mlcommons/chakra/commit/c236cfaeeff459cd508fb266b6e0e2b63dd44e87), introduces substantial updates and improvements, reflecting our commitment to staying at the forefront of technology and user needs.
+We are excited to announce the release of Chakra schema v0.0.4, dated October 10th, 2023. This release, available in commit version [c236cfa](https://github.com/mlcommons/chakra/commit/c236cfaeeff459cd508fb266b6e0e2b63dd44e87), introduces substantial updates and improvements, reflecting our commitment to staying at the forefront of technology and user needs.
 
 ## Key Changes in v0.0.4
 
