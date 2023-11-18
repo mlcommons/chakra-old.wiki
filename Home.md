@@ -23,7 +23,7 @@ Chakra's comprehensive approach includes:
 ### Enhanced Tools for Downstream Applications
 As part of downstream tool enhancement, Chakra focuses on:
 
-- **Replay Tools**: Involves accurately replaying execution traces to benchmark and optimize systems. Example tools include the [PARAM repository](https://github.com/facebookresearch/param) and its [related research paper](https://dl.acm.org/doi/abs/10.1145/3579371.3589072) for detailed insights.
+- **Replay Tools**: Involves accurately replaying execution traces to benchmark and optimize systems. Example tools include [PARAM](https://github.com/facebookresearch/param) and its [related research paper](https://dl.acm.org/doi/abs/10.1145/3579371.3589072) for detailed insights.
 - **Simulation Tools**: Utilizing simulation platforms like [ASTRA-sim](https://github.com/astra-sim/astra-sim) to model and analyze performance of AI workload executions in a controlled environment.
 
 ## Contributing to Chakra
