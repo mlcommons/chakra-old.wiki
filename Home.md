@@ -8,9 +8,9 @@ Chakra offers an innovative graph-based representation for AI/ML workload specif
 
 ## Purpose
 Chakra's purpose encompasses:
-- **Facilitating Rapid Issue Resolution**: Enabling teams to swiftly reproduce bugs or performance issues observed in production.
 - **Projecting Workloads for Future AI Systems**: Assisting in the co-design of upcoming AI technologies, beneficial for internal cloud/hyperscaler use cases, vendor collaborations, and open industry-academic sharing.
 - **Overcoming Benchmarking Challenges**: Addressing the limitations in existing benchmarking methods, particularly in creating stand-alone reproducers while safeguarding proprietary information.
+- **Facilitating Rapid Issue Resolution**: Enabling teams to swiftly reproduce bugs or performance issues observed in production.
 
 ## Schema Standardization and Enhanced Tools
 Chakra's comprehensive approach includes:
