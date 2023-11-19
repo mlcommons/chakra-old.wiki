@@ -13,8 +13,8 @@
   - [Installation Guide](Installation-Guide)
 - **Resources**
   - [Publications](Research-Papers)
+  - [Videos](Videos)
   - [Google Drive](https://drive.google.com/drive/folders/13Ojg7fLGONj5_YpYLXBKPU630PdfeFoo)
-  - [YouTube Videos](#)
   - [FAQ](FAQ)
 - **Contributing**
   - [Code of Conduct](Code-of-Conduct)
