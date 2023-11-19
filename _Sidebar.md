@@ -4,7 +4,6 @@
   - [Working Group](https://mlcommons.us21.list-manage.com/subscribe?u=8a4948c98e20b539fcbb3fb07&id=db1322ee57)
   - [Discord](https://discord.com/invite/g6KUH6WvMa)
   - [GitHub Repository](https://github.com/mlcommons/chakra/)
-  - [YouTube Videos](#)
 - **Chakra Schema Release Notes**
   - [v0.0.4](Chakra-Schema-v0.0.4-Release-Notes)
 - **Tools & Applications**
@@ -15,6 +14,7 @@
 - **Resources**
   - [Publications](Research-Papers)
   - [Google Drive](https://drive.google.com/drive/folders/13Ojg7fLGONj5_YpYLXBKPU630PdfeFoo)
+  - [YouTube Videos](#)
   - [FAQ](FAQ)
 - **Contributing**
   - [Code of Conduct](Code-of-Conduct)
