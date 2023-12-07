@@ -11,6 +11,7 @@
   - [Simulation Tools](Home#enhanced-tools-for-downstream-applications)
 - **Getting Started**
   - [Installation Guide](Installation-Guide)
+  - [PyTorch Execution Trace Simulation on a Simulator](PyTorch-Execution-Trace-Simulation-on-a-Simulator)
 - **Resources**
   - [Publications](Research-Papers)
   - [Videos](Videos)
