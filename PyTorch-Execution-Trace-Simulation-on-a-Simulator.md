@@ -81,7 +81,7 @@ $ python3 -m chakra.et_converter.et_converter --input_type PyTorch --input_filen
 ```
 
 ### Running Simulation
-Finally, this section covers running the traces on a simulator for performance estimation and design space exploration. You should provide the path prefix to the execution trace in `--workload-configuration`. The naming rule for execution traces follows the format {path prefix}.{npu_id}.et. This argument provides the path prefix.
+Finally, this section covers running the traces on a simulator for performance estimation and design space exploration. You should provide the path prefix to the execution trace in `--workload-configuration`. The naming rule for execution traces follows the format {path prefix}.{npu_id}.et.
 ```
 $ git clone --recurse-submodules git@github.com:astra-sim/astra-sim.git
 $ cd ./astra-sim/
